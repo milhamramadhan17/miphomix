@@ -1,0 +1,2 @@
+4fb92ae859a33aacd961ae43ca95b3ff543b8369ab50775f8ad29436453dd9982f97f47a0af7fc401da945c2fd73705d72aed7c324b4dfd56140576abbc0ad07
+{"beli": "", "cabut": [], "plugin": [{"id": "timer-flash-sale", "versi": "1.0", "ikon": "jam", "api": 1, "nama": "Timer flash sale", "ket": "Hitung mundur di atas siaran, bisa berulang otomatis", "nama_en": "Flash sale timer", "ket_en": "A countdown over your stream that can repeat by itself", "ukuran": 2768}]}
