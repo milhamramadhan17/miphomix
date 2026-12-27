@@ -6,7 +6,7 @@ MiphoMix adalah aplikasi Windows untuk siaran langsung dan rekaman video. Aplika
 
 ## Unduh
 
-Buka [versi terbaru](../../releases/latest), lalu unduh file pemasangnya (`…-Setup-….exe`).
+Buka [versi terbaru](../../releases/latest), lalu unduh `MiphoMix-Setup-….exe`.
 
 Sesudah terpasang, MiphoMix memberi tahu kalau ada versi baru dan bisa diperbarui dari dalam aplikasi.
 
