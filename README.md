@@ -6,7 +6,7 @@ MiphoMix adalah aplikasi Windows untuk siaran langsung dan rekaman video. Aplika
 
 ## Unduh
 
-Buka [versi terbaru](../../releases/latest), lalu unduh `MiphoLive-Setup-….exe`. Nama filenya masih memakai nama lama aplikasi ini, MiphoLive.
+Buka [versi terbaru](../../releases/latest), lalu unduh file pemasangnya (`…-Setup-….exe`).
 
 Sesudah terpasang, MiphoMix memberi tahu kalau ada versi baru dan bisa diperbarui dari dalam aplikasi.
 
@@ -22,6 +22,6 @@ Sesudah terpasang, MiphoMix memberi tahu kalau ada versi baru dan bisa diperbaru
 
 Plugin Pass adalah lisensi digital untuk memakai plugin tambahan di MiphoMix. Cukup sekali bayar untuk semua plugin, termasuk plugin yang dirilis nanti. Satu kode berlaku untuk satu PC dan bisa dipindah ke PC lain.
 
-Plugin yang sudah tersedia: **Timer flash sale**.
+Plugin yang sudah tersedia: **Timer flash sale** dan **Restream**.
 
 Pembelian Plugin Pass akan segera dibuka. MiphoMix tetap bisa dipakai gratis tanpa Plugin Pass.
