@@ -1,2 +1,2 @@
-c60fa31b1d6fda28140b59b3c669508c977d949d1087bca932279266ce2c011b0122b7547997b18910cc07982b507cddb2b967b1592c3da04c33b0841407f70b
-{"beli": "", "cabut": [], "plugin": [{"id": "timer-flash-sale", "repo": "miphomix-plugin-timer-flash-sale"}]}
+09fe12f583b686d46a78d31e63817540052f9418cf0d4b2bd3af246f8374d9174d400edbcf6184d31ba15860ede5eb7d2aa24a1cbb6e55b8c0cfd5e7c5a4fc03
+{"beli": "", "cabut": [], "plugin": [{"id": "timer-flash-sale", "repo": "miphomix-plugin-timer-flash-sale"}, {"id": "restream", "repo": "miphomix-plugin-restream"}], "harga": "Rp199.000"}
