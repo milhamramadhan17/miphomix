@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Panduan MiphoMix</title>
+<meta name="claude:search" content="Cara memasang dan memakai MiphoMix, aplikasi live dan rekaman gratis untuk Windows. Berisi langkah bergambar, daftar isi, pencarian, tombol pintas, dan cara mengatasi masalah.">
+<meta name="description" content="Cara memasang dan memakai MiphoMix, aplikasi live dan rekaman gratis untuk Windows.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Panduan MiphoMix"><meta property="og:description" content="Cara memasang dan memakai MiphoMix, aplikasi live dan rekaman gratis untuk Windows."><meta property="og:image" content="https://milhamramadhan17.github.io/miphomix/logo.png">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="gaya.css">
+</head>
+<body>
+<a class="lewati" href="#isi">Langsung ke isi</a>
+<header><a class="merek" href="#atas"><svg viewBox="84 108 344 296" aria-hidden="true"><rect x="84" y="108" width="228" height="228" rx="46" fill="#34D399"/><rect x="200" y="176" width="228" height="228" rx="46" fill="#F43F5E"/><path d="M246 176H312V290A46 46 0 0 1 266 336H200V222A46 46 0 0 1 246 176Z" fill="#fff"/></svg><span>MiphoMix</span></a><nav aria-label="Bahasa"><a href="en/index.html" lang="en">English</a><a class="unduh" href="https://github.com/milhamramadhan17/miphomix/releases/latest">Unduh gratis</a></nav></header>
+<div class="kepala" id="atas"><div><h1>Panduan MiphoMix</h1><p>Dari memasang aplikasi sampai live pertama, lalu overlay, suara, dan rekaman. Berlaku untuk versi 0.12.0.</p>
+<p class="aksi"><a href="#live-pertama">Mulai live pertama</a><a href="#masalah">Ada masalah</a></p></div><img src="gambar/id/utama.webp" width="2160" height="1215" alt=""></div>
+<div class="badan">
+<aside><details open><summary>Daftar isi</summary><label for="cari">Cari di panduan</label><input id="cari" type="search" autocomplete="off"><p id="nihil" role="status" hidden>Tidak ada bagian yang cocok. Coba kata lain.</p><nav id="daftar" aria-label="Daftar isi"><div><b>Mulai</b><a href="#pasang">Memasang MiphoMix</a><a href="#layar">Mengenal layar utama</a><a href="#live-pertama">Live pertama kamu</a></div><div><b>Menyiapkan siaran</b><a href="#input">Menambah sumber gambar dan suara</a><a href="#tayang">Berganti tampilan</a><a href="#overlay">Kartu produk, tulisan, dan logo</a><a href="#suara">Mengatur suara</a></div><div><b>Siaran dan rekaman</b><a href="#tujuan">Tujuan live, kunci, dan kualitas</a><a href="#rekam">Merekam</a><a href="#kamera-virtual">Kamera virtual</a><a href="#layar-kedua">Layar kedua dan Multiview</a></div><div><b>Lainnya</b><a href="#workspace">Menyimpan susunan</a><a href="#plugin">Plugin dan Plugin Pass</a><a href="#pintasan">Tombol pintas</a><a href="#masalah">Mengatasi masalah</a><a href="#perbarui">Memperbarui dan menghapus</a><a href="#bantuan">Masih butuh bantuan?</a></div></nav></details></aside>
+<main id="isi">
+<section id="pasang"><h2><a href="#pasang">Memasang MiphoMix</a></h2><p>MiphoMix berjalan di Windows 10 dan 11 (64-bit). Aplikasinya gratis dan hasil siarannya tanpa watermark.</p>
+<ol>
+<li>Buka <a href="https://github.com/milhamramadhan17/miphomix/releases/latest">halaman unduhan</a>, lalu klik file <b>MiphoMix-Setup-….exe</b>. Ukurannya sekitar 72 MB.</li>
+<li>Buka file itu. Tidak ada pilihan yang perlu diisi, dan MiphoMix terbuka sendiri setelah terpasang.</li>
+<li>Tunggu persiapannya sampai 100%. Pembukaan pertama sedikit lebih lama karena MiphoMix mengenali komponen di PC kamu.</li>
+</ol>
+<div class="note"><b>Muncul “Windows protected your PC”?</b><p>Installer MiphoMix belum punya sertifikat penerbit, jadi Windows bisa memberi peringatan. Pastikan kamu mengunduhnya dari halaman di atas. Kalau yakin, pilih <b>More info</b>, lalu <b>Run anyway</b>.</p></div>
+<p>Bahasa bisa diganti kapan saja lewat <b>Lainnya</b> &gt; <b>Bahasa / Language</b>, asalkan tidak sedang live, merekam, atau memakai kamera virtual.</p></section>
+<section id="layar"><h2><a href="#layar">Mengenal layar utama</a></h2><p>Ada dua layar yang perlu dibedakan. <span class="pv">Preview</span> hanya kamu yang melihat, tempat menyiapkan tampilan berikutnya. <span class="pg">Program</span> adalah yang dilihat penonton dan masuk ke rekaman.</p>
+<figure class="peta"><img src="gambar/id/utama.webp" width="2160" height="1215" alt="Layar utama MiphoMix dengan tujuh bagian bernomor"><i style="left:1.6%;top:73.4%">1</i><i style="left:9%;top:16%">2</i><i style="left:29.5%;top:28.4%">3</i><i style="left:38.3%;top:16%">4</i><i style="left:66.3%;top:17.2%">5</i><i style="left:66.3%;top:41.5%">6</i><i style="left:86.6%;top:3.4%">7</i></figure>
+<ol class="kunci">
+<li><b>Input</b>: semua sumber gambar. Klik sekali untuk Preview, klik dua kali untuk langsung ke Program.</li>
+<li><b>Preview</b>: tampilan yang sedang disiapkan.</li>
+<li><b>CUT dan Fade</b>: memindahkan Preview ke Program.</li>
+<li><b>Program</b>: tampilan yang sedang tayang.</li>
+<li><b>Overlay</b>: kartu produk, tulisan, dan logo di atas siaran.</li>
+<li><b>Audio Mixer</b>: volume dan bisu tiap sumber suara.</li>
+<li><b>Rekam dan MULAI LIVE</b>.</li>
+</ol>
+<p>Panel bisa disusun ulang dengan menyeret judulnya. Untuk mengembalikannya, buka menu <b>Tampilan</b> &gt; <b>Kembalikan tata letak bawaan</b>. Di jendela yang sempit, tombol menu ini hanya bertuliskan nama susunannya, misalnya <b>Standar</b>.</p></section>
+<section id="live-pertama"><h2><a href="#live-pertama">Live pertama kamu</a></h2><p>Contoh ini memakai YouTube. Untuk tempat lain langkahnya sama, hanya alamat server dan kuncinya yang berbeda.</p>
+<ol>
+<li><b>Pilih ukuran layar.</b> Klik tombol ukuran di kiri atas. Pakai 9:16 untuk siaran tegak, atau 16:9 untuk siaran mendatar.</li>
+<li><b>Tambah kamera.</b> Klik <b>+ Tambah input</b>, pilih <b>Kamera</b>, lalu <b>Tambah</b>.</li>
+<li><b>Tambah mikrofon.</b> Klik <b>+ Tambah input</b> lagi dan pilih <b>Mikrofon / line-in</b>. Bicara sebentar, garis hijau di Audio Mixer harus bergerak.</li>
+<li><b>Tayangkan kameranya.</b> Klik kartu kamera supaya masuk Preview, lalu tekan <b>CUT</b>.</li>
+<li><b>Ambil kunci stream.</b> Di YouTube Studio, klik <b>Buat</b> (Create) &gt; <b>Mulai live</b> (Go live), buka tab <b>Streaming</b> (Stream), lalu salin kunci streaming-nya.</li>
+<li><b>Buka Siapkan live.</b> Klik <b>MULAI LIVE</b>. Tombol ini belum menyiarkan apa pun. Pilih <b>YouTube</b>, lalu tempel kuncinya.</li>
+<li><b>Mulai.</b> Kalau sudah siap, tekan tombol merah <b>Mulai live ke YouTube</b>.</li>
+</ol>
+<figure><a href="gambar/id/siapkan-live.webp"><img src="gambar/id/siapkan-live.webp" width="1676" height="1112" alt="Jendela Siapkan live dengan YouTube terpilih dan tulisan Semua siap" loading="lazy"></a></figure>
+<p>Untuk berhenti, klik tombol <b>LIVE</b> di kanan atas. Kalau siarannya dijadwalkan di YouTube, klik juga <b>Akhiri streaming</b> (End stream) di YouTube Studio.</p>
+<div class="note"><b>Baru pertama kali live di YouTube?</b><p>Channel kamu harus terverifikasi, usiamu minimal 16 tahun, dan tidak sedang dibatasi untuk live. Siapkan sebelum hari siaran. <a href="https://support.google.com/youtube/answer/2474026">Syarat lengkap dari YouTube</a></p></div></section>
+<section id="input"><h2><a href="#input">Menambah sumber gambar dan suara</a></h2><p>Klik <b>+ Tambah input</b>, pilih jenisnya, lalu <b>Tambah</b>.</p>
+<figure><a href="gambar/id/tambah-input.webp"><img src="gambar/id/tambah-input.webp" width="1286" height="1154" alt="Jendela Tambah input dengan pilihan jenis sumber" loading="lazy"></a></figure>
+<table class="stack"><thead><tr><th>Jenis</th><th>Kapan dipakai</th></tr></thead><tbody>
+<tr><td>Kamera</td><td>Webcam atau capture card. Satu kamera hanya bisa dibuka satu kali.</td></tr>
+<tr><td>Layar PC</td><td>Menampilkan seluruh isi satu monitor.</td></tr>
+<tr><td>Aplikasi</td><td>Menampilkan satu jendela saja. Tetap tertangkap walau tertutup jendela lain, tetapi jangan diperkecil (minimize).</td></tr>
+<tr><td>Game</td><td>Otomatis menangkap game yang sedang layar penuh. Pilih mode Borderless di pengaturan game supaya paling lancar.</td></tr>
+<tr><td>Video, Gambar</td><td>File dari PC: mp4, mov, mkv, PNG, atau JPG.</td></tr>
+<tr><td>Komposisi</td><td>Gabungan sampai 10 lapisan dari input lain, misalnya kamera kecil di atas game.</td></tr>
+<tr><td>Warna polos, Pola uji</td><td>Latar satu warna, atau gambar uji untuk mencoba tanpa kamera.</td></tr>
+<tr><td>Mikrofon, Suara PC, Musik</td><td>Sumber suara tanpa gambar. Masuk ke Audio Mixer.</td></tr>
+</tbody></table>
+<h3>Mengatur input</h3>
+<p>Klik <b>⋮</b> di kartu input, atau klik kanan kartunya. Di tab <b>Umum</b> kamu bisa mengganti nama, zoom, memutar, dan mencerminkan gambar. Di tab <b>Efek</b> ada layar hijau, koreksi warna, filter warna, haluskan kulit, dan penajam. Layar hijau perlu gambar yang diolah kartu grafis.</p>
+<h3>Video dari file</h3>
+<p>Tiga tombol di kartu video mengatur jalannya: <b>⏸</b> menjeda saat tidak di Program, <b>⏮</b> mengulang dari awal setiap kali tayang, dan <b>🔁</b> memutar berulang.</p>
+<h3>Kalau input sudah banyak</h3>
+<p>Tekan <kbd>G</kbd> untuk mengganti ukuran semua kartu: Besar, Kecil, Mini. Kamu juga bisa mencari nama atau nomor input, menandai favorit lewat klik kanan, dan membuka <b>Lihat semua</b>.</p></section>
+<section id="tayang"><h2><a href="#tayang">Berganti tampilan</a></h2><p>Pilih input ke Preview dulu, periksa, baru pindahkan ke Program.</p>
+<ul>
+<li><b>CUT</b> mengganti gambar seketika. Tombol pintasnya <kbd>Spasi</kbd>.</li>
+<li><b>Fade</b>, <b>Geser</b>, atau <b>Stinger</b> memakai transisi. Pilih jenisnya di bawah tombol, lalu tekan <kbd>Enter</kbd>.</li>
+</ul>
+<h3>Beberapa input dalam satu layar</h3>
+<p>Klik <b>Layout</b> di atas untuk susunan siap pakai: PIP, Bagi 2, Bagi 3, Grid 4, atau Produk besar. Pilih input untuk tiap kotak, lalu <b>Pasang di Preview</b>.</p>
+<figure><a href="gambar/id/layout.webp"><img src="gambar/id/layout.webp" width="926" height="659" alt="Jendela pilihan layout dengan susunan PIP" loading="lazy"></a></figure>
+<p>Kalau ingin mengatur posisi dan ukurannya sendiri, tambahkan input <b>Komposisi</b>. Kalau komposisi itu sedang tayang, MiphoMix menawarkan untuk mengubah salinannya saja supaya penonton tidak melihat prosesnya.</p>
+<h3>Stinger, animasi pergantian</h3>
+<p>Stinger adalah animasi yang menutup layar sebentar, lalu gambar di belakangnya berganti. Di pilihan <b>Transisi</b>, pilih <b>Tambah Stinger…</b> dan masukkan file WebM, MOV, atau kumpulan PNG yang transparan, paling lama 10 detik. Titik gantinya dicari otomatis dan bisa digeser.</p></section>
+<section id="overlay"><h2><a href="#overlay">Kartu produk, tulisan, dan logo</a></h2><p>Overlay tampil di atas gambar apa pun yang sedang tayang. Klik namanya untuk menampilkan, klik lagi untuk menyembunyikan. Delapan yang pertama juga bisa dengan <kbd>F1</kbd> sampai <kbd>F8</kbd>.</p>
+<ol>
+<li>Klik <b>⋮</b> di overlay yang ingin diubah, atau <b>+ Tambah overlay</b> untuk membuat yang baru. Paling banyak 16.</li>
+<li>Pilih gayanya: lower third, kartu produk, flash sale, teks pojok, teks bebas, atau gambar sendiri.</li>
+<li>Isi tulisannya, lalu seret posisinya di gambar sebelah kanan. Roda mouse mengubah ukuran.</li>
+<li>Klik <b>Simpan</b>.</li>
+</ol>
+<figure><a href="gambar/id/overlay.webp"><img src="gambar/id/overlay.webp" width="1346" height="977" alt="Jendela pengaturan overlay kartu produk" loading="lazy"></a></figure>
+<p>Untuk logo, banner, atau bingkai buatanmu dari Canva atau Photoshop, klik <b>Ambil dari file…</b>. Pakai PNG dengan latar transparan. Gambar yang bentuknya sama dengan layar otomatis memenuhi layar.</p></section>
+<section id="suara"><h2><a href="#suara">Mengatur suara</a></h2><p>Tiap sumber suara punya baris sendiri di Audio Mixer. <b>MASTER</b> adalah gabungan yang dikirim ke siaran dan rekaman.</p>
+<figure class="kecil"><a href="gambar/id/suara-terbuka.webp"><img src="gambar/id/suara-terbuka.webp" width="739" height="775" alt="Audio Mixer dengan pengaturan mikrofon terbuka" loading="lazy"></a></figure>
+<ul>
+<li><b>M</b> membisukan saluran itu untuk penonton.</li>
+<li><b>S</b> (Solo) hanya mengubah yang kamu dengar di headset. Siaran tidak berubah.</li>
+<li>Klik dua kali slider untuk kembali ke 0 dB.</li>
+<li>Klik nama saluran untuk membuka pengaturan lainnya.</li>
+</ul>
+<h3>Suara video, aplikasi, dan game</h3>
+<p>Suaranya hanya terdengar penonton saat gambarnya ada di Program. Kalau ingin selalu terdengar, buka salurannya lalu matikan <b>Ikut Program</b>.</p>
+<h3>Musik mengecil saat kamu bicara</h3>
+<ol>
+<li>Klik nama saluran mikrofon, lalu <b>Efek</b>.</li>
+<li>Klik <b>+ Tambah efek</b> dan pilih <b>Kompresor + ducking</b>.</li>
+<li>Centang <b>Ducking</b>, lalu pilih saluran musiknya.</li>
+</ol>
+<p>Efek lain yang tersedia: hapus noise untuk mikrofon, gerbang suara, EQ dengan potong dengung, dan limiter supaya suara tidak pecah.</p>
+<h3>Suara tidak pas dengan gerak bibir</h3>
+<p>Buka saluran mikrofon, lalu isi <b>Tunda</b>. Mulai dari 100 ms dan naikkan sedikit demi sedikit. Untuk webcam atau capture card biasanya antara 100 sampai 400 ms.</p>
+<h3>Mendengar siaran sendiri</h3>
+<p>Klik ikon headset di MASTER. Perangkatnya dipilih lewat <b>Dengar lewat</b>. Pakai headset supaya mikrofon tidak menangkap suaranya dan berdenging.</p></section>
+<section id="tujuan"><h2><a href="#tujuan">Tujuan live, kunci, dan kualitas</a></h2><p>Semuanya ada di <b>Siapkan live</b>, jendela yang terbuka saat kamu menekan <b>MULAI LIVE</b>. Tiap tujuan punya alamat server dan kunci sendiri, jadi cukup diisi sekali. Kunci disimpan terkunci di PC kamu.</p>
+<h3>YouTube</h3><p>Alamat servernya sudah terisi. Kamu hanya perlu menempel kunci stream.</p>
+<h3>TikTok</h3>
+<p>Kamu perlu alamat server dan kunci stream dari TikTok, dan tidak semua akun mendapatkannya. TikTok yang menentukan akun mana yang boleh. Kalau sudah punya aksesnya, salin <b>Server URL</b> dan <b>Stream key</b> dari halaman LIVE TikTok di komputer. Periksa lagi kuncinya tiap mau live, karena bisa berubah.</p>
+<p>Belum punya kunci? Kamu bisa mencoba mengirim gambar MiphoMix ke TikTok LIVE Studio lewat <a href="#kamera-virtual">kamera virtual</a>.</p>
+<h3>Facebook, Shopee, dan lainnya</h3><p>Pilih <b>+ Tujuan lain</b>, beri nama, lalu isi alamat server dan kunci dari layanan itu. Alamatnya harus diawali <code>rtmp://</code> atau <code>rtmps://</code>.</p>
+<div class="note"><b>Jangan bagikan kunci stream.</b><p>Siapa pun yang memegang kuncinya bisa siaran di akunmu. Kalau terlanjur terlihat orang lain, buat kunci baru di layanan itu.</p></div>
+<h3>Memilih kualitas</h3>
+<p>Angka ini untuk ukuran 1080×1920 atau 1920×1080. MiphoMix menganggap aman kalau kebutuhannya paling banyak 70% dari kecepatan upload kamu.</p>
+<div class="scroll"><table><thead><tr><th>Kualitas</th><th>30 fps</th><th>60 fps</th></tr></thead><tbody><tr><td>Hemat</td><td>3,5 Mbps</td><td>5,1 Mbps</td></tr><tr><td>Standar</td><td>6,2 Mbps</td><td>9,2 Mbps</td></tr><tr><td>Tinggi</td><td>9,2 Mbps</td><td>13,7 Mbps</td></tr></tbody></table></div>
+<h3>Arti hasil pengecekan</h3>
+<p><b>Merah</b> harus dibereskan dulu, misalnya internet mati atau kunci kosong. <b>Kuning</b> sebaiknya dibereskan, tetapi boleh dilewati. Kunci stream baru bisa dipastikan benar oleh servernya saat live dimulai.</p>
+<h3>Kalau internet putus di tengah live</h3>
+<p>MiphoMix menyambung ulang sendiri sampai berhasil atau kamu menghentikannya. Rekaman tetap berjalan.</p></section>
+<section id="rekam"><h2><a href="#rekam">Merekam</a></h2><p>Klik <b>Rekam</b> untuk mulai dan klik lagi untuk selesai. Tombol pintasnya <kbd>Ctrl</kbd> + <kbd>R</kbd>. Bisa dipakai tanpa live.</p>
+<ul>
+<li>Hasilnya file MP4 di folder <b>Video\MiphoMix</b>, dengan tanggal dan jam di namanya.</li>
+<li>Folder dan nama file bisa diganti di <b>Output</b>.</li>
+<li>Supaya siaran selalu ikut direkam, centang <b>Rekam juga siarannya</b> di Siapkan live.</li>
+<li>Kalau sisa disk tinggal 1 GB, rekaman berhenti dan disimpan supaya filenya tidak rusak.</li>
+</ul></section>
+<section id="kamera-virtual"><h2><a href="#kamera-virtual">Kamera virtual</a></h2><p>Kamera virtual membuat Program MiphoMix muncul sebagai kamera bernama <b>MiphoMix</b> di aplikasi lain.</p>
+<ol>
+<li>Klik <b>Kamera virtual</b> di atas layar Program.</li>
+<li>Klik <b>Pasang kamera virtual</b>, lalu izinkan saat Windows bertanya. Ini hanya sekali.</li>
+<li>Pastikan statusnya <b>Menyala</b>.</li>
+<li>Di aplikasi tujuan, pilih kamera <b>MiphoMix</b>. Kalau belum ada di daftar, tutup dan buka lagi aplikasinya.</li>
+</ol>
+<figure><a href="gambar/id/kamera-virtual.webp"><img src="gambar/id/kamera-virtual.webp" width="1346" height="971" alt="Jendela kamera virtual dengan pilihan bentuk gambar dan kualitas" loading="lazy"></a></figure>
+<p>Pilih <b>Mendatar 16:9</b> untuk rapat, atau <b>Ikut layar siaran</b> kalau tujuannya siaran tegak. Kamera hanya membawa gambar, jadi pilih mikrofonmu langsung di aplikasi tujuan.</p>
+<div class="note"><b>Coba dulu sebelum hari acara.</b><p>Kamera virtual belum kami pastikan di semua aplikasi, termasuk Zoom, Google Meet, dan TikTok LIVE Studio. Kalau tidak muncul di aplikasimu, <a href="#bantuan">kabari kami</a>.</p></div></section>
+<section id="layar-kedua"><h2><a href="#layar-kedua">Layar kedua dan Multiview</a></h2><p>Klik <b>Layar</b> di atas Program, lalu pilih isi tiap layar:</p>
+<ul>
+<li><b>Program</b> menampilkan siaran layar penuh, cocok untuk proyektor atau TV.</li>
+<li><b>Multiview</b> untuk operator: Preview, Program, dan sampai 8 input sekaligus, lengkap dengan jam dan meter suara. Klik kotaknya untuk memilih input. Tidak ikut masuk siaran.</li>
+</ul>
+<p>Hanya punya satu layar? Pilih <b>Jendela biasa</b>. Layar kedua tidak terlihat? Tekan <kbd>Win</kbd> + <kbd>P</kbd> dan pilih <b>Perluas</b>. Tekan <kbd>Esc</kbd> untuk menutup tampilan di layar itu.</p></section>
+<section id="workspace"><h2><a href="#workspace">Menyimpan susunan</a></h2><p>MiphoMix mengingat susunan terakhir dan memuatnya lagi saat dibuka. Kalau kamu punya beberapa jenis siaran, simpan masing-masing sebagai <b>Workspace</b>.</p>
+<ol><li>Atur input, suara, dan ukuran layar sampai pas.</li><li>Klik <b>Workspace</b>, beri nama, lalu <b>Simpan susunan sekarang</b>.</li><li>Lain kali, buka <b>Workspace</b> dan panggil namanya.</li></ol>
+<p><b>Simpan ke file…</b> berguna untuk cadangan. Kunci stream tidak ikut disimpan di file itu. Gambar dan video juga tidak ikut, jadi file aslinya harus tetap ada di tempat yang sama.</p></section>
+<section id="plugin"><h2><a href="#plugin">Plugin dan Plugin Pass</a></h2><p>MiphoMix tetap gratis tanpa plugin. Plugin adalah fitur tambahan yang dibuka dengan <b>Plugin Pass</b>: Rp199.000, sekali bayar untuk semua plugin, termasuk yang dirilis nanti. Satu kode berlaku untuk satu PC.</p>
+<div class="note"><b>Plugin Pass belum bisa dibeli.</b><p>Pembeliannya sedang disiapkan. Tombol belinya akan muncul di menu <b>Plugin</b> kalau sudah dibuka.</p></div>
+<figure><a href="gambar/id/plugin.webp"><img src="gambar/id/plugin.webp" width="1286" height="491" alt="Menu Plugin berisi Timer flash sale dan Restream" loading="lazy"></a></figure>
+<h3>Memakai kode</h3>
+<ol><li>Buka <b>Plugin</b>, klik <b>Sudah punya kode</b>, tempel kodenya, lalu <b>Aktifkan</b>.</li><li>Klik <b>Unduh</b> di plugin yang kamu butuhkan. Tidak ada plugin yang terunduh sendiri.</li><li>Klik <b>Pakai</b>.</li></ol>
+<p>Mau ganti PC atau memasang ulang Windows? Klik <b>Pindah ke PC lain</b> di PC lama dulu, baru pakai kodenya di PC baru.</p>
+<h3>Timer flash sale</h3>
+<p>Overlay hitung mundur dari 1 sampai 180 menit. Kalau waktunya habis, timer bisa mengulang, diam di 00:00, atau sembunyi sendiri. Hitungan dimulai setiap kali overlay ditampilkan.</p>
+<h3>Restream</h3>
+<p>Plugin ini bisa tersambung ke akun Restream kamu, jadi kamu tidak perlu mengisi kunci stream. Kamu perlu akun Restream sendiri, dan batas serta biayanya mengikuti paket Restream kamu.</p>
+<ol><li>Di <b>Siapkan live</b>, pilih <b>Restream</b>, lalu <b>Hubungkan Restream</b>.</li><li>Login dan beri izin di browser, lalu kembali ke MiphoMix.</li><li>Nyalakan tempat yang ikut live. Tempat baru ditambahkan lewat situs Restream.</li></ol>
+<p>MiphoMix tidak berafiliasi dengan Restream. Untuk live ke TikTok, akunmu tetap harus memenuhi syarat TikTok dan Restream.</p></section>
+<section id="pintasan"><h2><a href="#pintasan">Tombol pintas</a></h2><p>Daftar ini juga ada di aplikasi, tekan <kbd>?</kbd>. Tombol pintas tidak bekerja saat kamu sedang mengetik di kolom isian.</p><table class="pin"><tbody><tr><td><kbd>Spasi</kbd></td><td>CUT, Preview ke Program</td></tr><tr><td><kbd>Enter</kbd></td><td>Transisi pilihan</td></tr><tr><td><kbd>1</kbd> – <kbd>9</kbd></td><td>Input nomor itu ke Preview</td></tr><tr><td><kbd>Ctrl</kbd> + <kbd>1</kbd> – <kbd>9</kbd></td><td>Input nomor itu langsung ke Program</td></tr><tr><td><kbd>F1</kbd> – <kbd>F8</kbd></td><td>Tampilkan atau sembunyikan overlay</td></tr><tr><td><kbd>Ctrl</kbd> + <kbd>R</kbd></td><td>Mulai atau hentikan rekaman</td></tr><tr><td><kbd>Ctrl</kbd> + <kbd>L</kbd></td><td>Buka Siapkan live. Saat live, tekan dua kali untuk berhenti</td></tr><tr><td><kbd>Ctrl</kbd> + <kbd>M</kbd></td><td>Bisukan atau bunyikan semua mikrofon</td></tr><tr><td><kbd>G</kbd></td><td>Ganti ukuran semua kartu input</td></tr><tr><td><kbd>Shift</kbd> + <kbd>G</kbd></td><td>Ganti ukuran satu kartu di bawah kursor</td></tr><tr><td><kbd>?</kbd></td><td>Buka daftar tombol pintas</td></tr></tbody></table></section>
+<section id="masalah"><h2><a href="#masalah">Mengatasi masalah</a></h2><details><summary>Kamera tidak mengirim gambar</summary><p>Tutup aplikasi lain yang memakai kamera itu, lalu cabut dan pasang lagi kabelnya. Kalau masih kosong, buka <b>Atur input</b> dan coba resolusi yang lebih rendah.</p></details>
+<details><summary>Penonton tidak mendengar suara</summary><p>Lihat meter <b>MASTER</b>. Kalau diam, pastikan <b>M</b> tidak menyala di Master maupun mikrofon. Kalau meternya bergerak tetapi kamu sendiri tidak mendengar apa-apa, siarannya tidak bermasalah. Klik ikon headset di MASTER untuk ikut mendengar.</p></details>
+<details><summary>Gambar patah-patah</summary><p>Tutup aplikasi lain, kurangi input video, lalu pilih 30 fps di menu ukuran layar. Kalau masih berat, pakai ukuran 720p. Pastikan laptop tersambung ke charger.</p></details>
+<details><summary>Muncul “LIVE gagal tersambung, cek kunci stream”</summary><p>Hentikan live, lalu salin ulang alamat server dan kuncinya dari layanan tujuan. Jangan sampai ada spasi yang ikut tertempel.</p></details>
+<details><summary>Siaran tersendat walau gambar di MiphoMix lancar</summary><p>Biasanya upload internet kurang cepat. Pilih kualitas <b>Hemat</b>, pakai kabel LAN kalau bisa, dan hentikan unduhan lain.</p></details>
+<details><summary>Game tidak tertangkap</summary><p>Mode otomatis menunggu game yang layar penuh. Pilih mode Borderless di pengaturan game, atau pakai <b>Pilih satu game</b> dan pilih jendelanya.</p></details>
+<details><summary>Suara terdengar dobel atau berdenging</summary><p>Dobel biasanya karena <b>Suara PC</b> dan suara aplikasi atau game aktif bersamaan. Bisukan salah satunya. Berdenging biasanya karena mikrofon menangkap speaker, jadi pakai headset.</p></details>
+<details><summary>Ada tulisan “GPU mati · Coba lagi”</summary><p>Kartu grafis gagal mengolah gambar, jadi MiphoMix pindah ke CPU dan terasa lebih berat. Hentikan live dan rekaman, lalu klik tulisan itu. Memperbarui driver kartu grafis juga bisa membantu.</p></details>
+<details><summary>Ukuran layar, encoder, atau kualitas tidak bisa diganti</summary><p>Ketiganya dikunci selama live atau merekam. Hentikan dulu, baru ganti.</p></details></section>
+<section id="perbarui"><h2><a href="#perbarui">Memperbarui dan menghapus</a></h2><p>MiphoMix mengecek versi baru sendiri dan mengunduhnya saat kamu tidak live atau merekam. Kalau sudah siap, klik pemberitahuannya di bagian atas, lalu <b>Pasang sekarang</b> atau <b>Pasang saat ditutup</b>. Input dan pengaturanmu tetap ada. Untuk mengecek sendiri, buka <b>Lainnya</b> &gt; <b>Cek versi baru</b>.</p>
+<p>Untuk menghapus, buka <b>Setelan Windows</b> &gt; <b>Aplikasi</b>, cari MiphoMix, lalu pilih <b>Copot pemasangan</b>. File rekamanmu tidak ikut terhapus. Kalau punya Plugin Pass, klik <b>Pindah ke PC lain</b> dulu supaya kodenya bisa dipakai lagi.</p></section>
+<section id="bantuan"><h2><a href="#bantuan">Masih butuh bantuan?</a></h2><p>Tulis kendalamu di <a href="https://github.com/milhamramadhan17/miphomix/issues">halaman laporan MiphoMix</a> (perlu akun GitHub). Sebutkan versi MiphoMix, versi Windows, dan apa yang kamu lakukan sebelum masalahnya muncul.</p>
+<p>Catatan aplikasi ada di <b>Lainnya</b> &gt; <b>Buka catatan masalah</b>. Halaman laporan bisa dibaca semua orang, jadi jangan menulis kunci stream atau kode Plugin Pass di sana, dan baca dulu isi catatannya sebelum dilampirkan.</p></section>
+</main>
+</div>
+<footer><p>Tampilan aplikasi di gambar memakai toko dan produk contoh.</p><p><a href="https://github.com/milhamramadhan17/miphomix">MiphoMix di GitHub</a></p></footer>
+<script src="skrip.js"></script>
+</body>
+</html>

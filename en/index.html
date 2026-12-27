@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>MiphoMix guide</title>
+<meta name="claude:search" content="How to install and use MiphoMix, the free live streaming and recording app for Windows. Has illustrated steps, contents, search, shortcuts and troubleshooting.">
+<meta name="description" content="How to install and use MiphoMix, the free live streaming and recording app for Windows.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="MiphoMix guide"><meta property="og:description" content="How to install and use MiphoMix, the free live streaming and recording app for Windows."><meta property="og:image" content="https://milhamramadhan17.github.io/miphomix/logo.png">
+<link rel="icon" href="../logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../gaya.css">
+</head>
+<body>
+<a class="lewati" href="#isi">Skip to content</a>
+<header><a class="merek" href="#atas"><svg viewBox="84 108 344 296" aria-hidden="true"><rect x="84" y="108" width="228" height="228" rx="46" fill="#34D399"/><rect x="200" y="176" width="228" height="228" rx="46" fill="#F43F5E"/><path d="M246 176H312V290A46 46 0 0 1 266 336H200V222A46 46 0 0 1 246 176Z" fill="#fff"/></svg><span>MiphoMix</span></a><nav aria-label="Language"><a href="../index.html" lang="id">Indonesia</a><a class="unduh" href="https://github.com/milhamramadhan17/miphomix/releases/latest">Free download</a></nav></header>
+<div class="kepala" id="atas"><div><h1>MiphoMix guide</h1><p>From installing the app to your first live, then overlays, audio, and recording. Written for version 0.12.0.</p>
+<p class="aksi"><a href="#live-pertama">Start your first live</a><a href="#masalah">Something is wrong</a></p></div><img src="../gambar/en/utama.webp" width="2160" height="1215" alt=""></div>
+<div class="badan">
+<aside><details open><summary>Contents</summary><label for="cari">Search the guide</label><input id="cari" type="search" autocomplete="off"><p id="nihil" role="status" hidden>No matching section. Try another word.</p><nav id="daftar" aria-label="Contents"><div><b>Get started</b><a href="#pasang">Install MiphoMix</a><a href="#layar">Know the main screen</a><a href="#live-pertama">Your first live</a></div><div><b>Build your stream</b><a href="#input">Add video and audio sources</a><a href="#tayang">Switch shots</a><a href="#overlay">Product cards, text, and logos</a><a href="#suara">Set up audio</a></div><div><b>Stream and record</b><a href="#tujuan">Destinations, keys, and quality</a><a href="#rekam">Record</a><a href="#kamera-virtual">Virtual camera</a><a href="#layar-kedua">Second screen and Multiview</a></div><div><b>More</b><a href="#workspace">Save your setup</a><a href="#plugin">Plugins and Plugin Pass</a><a href="#pintasan">Keyboard shortcuts</a><a href="#masalah">Fix common problems</a><a href="#perbarui">Update and uninstall</a><a href="#bantuan">Still need help?</a></div></nav></details></aside>
+<main id="isi">
+<section id="pasang"><h2><a href="#pasang">Install MiphoMix</a></h2><p>MiphoMix runs on Windows 10 and 11 (64-bit). The app is free and adds no watermark to your stream.</p>
+<ol>
+<li>Open the <a href="https://github.com/milhamramadhan17/miphomix/releases/latest">download page</a> and click <b>MiphoMix-Setup-….exe</b>. It is about 72 MB.</li>
+<li>Open the file. There is nothing to fill in, and MiphoMix opens by itself once installed.</li>
+<li>Wait for the setup screen to reach 100%. The first start takes a little longer while MiphoMix detects the components in your PC.</li>
+</ol>
+<div class="note"><b>Seeing “Windows protected your PC”?</b><p>The MiphoMix installer does not have a publisher certificate yet, so Windows may show a warning. Make sure you downloaded it from the page above. If you are sure, choose <b>More info</b>, then <b>Run anyway</b>.</p></div>
+<p>You can change the language at any time in <b>More</b> &gt; <b>Bahasa / Language</b>, as long as you are not live, recording, or using the virtual camera.</p></section>
+<section id="layar"><h2><a href="#layar">Know the main screen</a></h2><p>There are two screens to tell apart. Only you see <span class="pv">Preview</span>, where you get the next shot ready. <span class="pg">Program</span> is what viewers see and what gets recorded.</p>
+<figure class="peta"><img src="../gambar/en/utama.webp" width="2160" height="1215" alt="The MiphoMix main screen with seven numbered parts"><i style="left:1.6%;top:73.4%">1</i><i style="left:9%;top:16%">2</i><i style="left:29.5%;top:28.4%">3</i><i style="left:38.3%;top:16%">4</i><i style="left:66.3%;top:17.2%">5</i><i style="left:66.3%;top:41.5%">6</i><i style="left:86.6%;top:3.4%">7</i></figure>
+<ol class="kunci">
+<li><b>Input</b>: all your video sources. Click once for Preview, double-click to go straight to Program.</li>
+<li><b>Preview</b>: the shot you are getting ready.</li>
+<li><b>CUT and Fade</b>: move Preview to Program.</li>
+<li><b>Program</b>: the shot that is on air.</li>
+<li><b>Overlay</b>: product cards, text, and logos on top of the stream.</li>
+<li><b>Audio Mixer</b>: volume and mute for each sound source.</li>
+<li><b>Record and GO LIVE</b>.</li>
+</ol>
+<p>Drag a panel by its title to rearrange the window. To undo that, open the <b>View</b> menu &gt; <b>Reset to default layout</b>. In a narrow window this menu button shows only the name of the layout, such as <b>Standard</b>.</p></section>
+<section id="live-pertama"><h2><a href="#live-pertama">Your first live</a></h2><p>This example uses YouTube. Other places work the same way, only the server address and key differ.</p>
+<ol>
+<li><b>Choose a screen size.</b> Click the size button at the top left. Use 9:16 for portrait streams or 16:9 for landscape.</li>
+<li><b>Add a camera.</b> Click <b>+ Add input</b>, choose <b>Camera</b>, then <b>Add</b>.</li>
+<li><b>Add a microphone.</b> Click <b>+ Add input</b> again and choose <b>Microphone / line-in</b>. Say something, and the green bar in the Audio Mixer should move.</li>
+<li><b>Put the camera on air.</b> Click the camera card to send it to Preview, then press <b>CUT</b>.</li>
+<li><b>Get your stream key.</b> In YouTube Studio, click <b>Create</b> &gt; <b>Go live</b>, open the <b>Stream</b> tab, and copy the stream key.</li>
+<li><b>Open Prepare to go live.</b> Click <b>GO LIVE</b>. This button does not broadcast anything yet. Choose <b>YouTube</b> and paste the key.</li>
+<li><b>Start.</b> When everything is ready, press the red <b>Go live to YouTube</b> button.</li>
+</ol>
+<figure><a href="../gambar/en/siapkan-live.webp"><img src="../gambar/en/siapkan-live.webp" width="1676" height="1112" alt="The Prepare to go live window with YouTube selected and Everything is ready" loading="lazy"></a></figure>
+<p>To stop, click the <b>LIVE</b> button at the top right. If you scheduled the stream on YouTube, also click <b>End stream</b> in YouTube Studio.</p>
+<div class="note"><b>First time live on YouTube?</b><p>Your channel must be verified, you must be at least 16, and you must have no current live streaming restrictions. Sort this out before the day of the stream. <a href="https://support.google.com/youtube/answer/2474026">Full requirements from YouTube</a></p></div></section>
+<section id="input"><h2><a href="#input">Add video and audio sources</a></h2><p>Click <b>+ Add input</b>, choose a type, then <b>Add</b>.</p>
+<figure><a href="../gambar/en/tambah-input.webp"><img src="../gambar/en/tambah-input.webp" width="1286" height="1154" alt="The Add input window with the source types" loading="lazy"></a></figure>
+<table class="stack"><thead><tr><th>Type</th><th>When to use it</th></tr></thead><tbody>
+<tr><td>Camera</td><td>A webcam or capture card. Each camera can only be opened once.</td></tr>
+<tr><td>PC screen</td><td>Shows everything on one monitor.</td></tr>
+<tr><td>App</td><td>Shows a single window. It is still captured behind other windows, but do not minimize it.</td></tr>
+<tr><td>Game</td><td>Automatically captures the game that is full screen. Choose Borderless mode in the game settings for the smoothest video.</td></tr>
+<tr><td>Video, Image</td><td>Files from your PC: mp4, mov, mkv, PNG, or JPG.</td></tr>
+<tr><td>Composition</td><td>Up to 10 layers from other inputs, such as a small camera over a game.</td></tr>
+<tr><td>Solid color, Test pattern</td><td>A plain background, or a test picture for trying things without a camera.</td></tr>
+<tr><td>Microphone, PC audio, Music</td><td>Sound sources with no picture. They appear in the Audio Mixer.</td></tr>
+</tbody></table>
+<h3>Input settings</h3>
+<p>Click <b>⋮</b> on an input card, or right-click the card. The <b>General</b> tab lets you rename, zoom, rotate, and mirror. The <b>Effects</b> tab has green screen, color correction, color filters, skin smoothing, and sharpening. Green screen needs video processing on the graphics card.</p>
+<h3>Video files</h3>
+<p>Three buttons on a video card control playback: <b>⏸</b> pauses it when it is not on Program, <b>⏮</b> restarts it each time it goes on air, and <b>🔁</b> loops it.</p>
+<h3>When you have many inputs</h3>
+<p>Press <kbd>G</kbd> to change the size of all cards: Large, Small, Mini. You can also search by name or number, mark favorites from the right-click menu, and open <b>View all</b>.</p></section>
+<section id="tayang"><h2><a href="#tayang">Switch shots</a></h2><p>Send an input to Preview first, check it, then move it to Program.</p>
+<ul>
+<li><b>CUT</b> switches instantly. The shortcut is <kbd>Space</kbd>.</li>
+<li><b>Fade</b>, <b>Slide</b>, or <b>Stinger</b> uses a transition. Choose one below the buttons, then press <kbd>Enter</kbd>.</li>
+</ul>
+<h3>Several inputs on one screen</h3>
+<p>Click <b>Layout</b> at the top for ready-made arrangements: PIP, Split 2, Split 3, Grid 4, or Large product. Pick an input for each slot, then <b>Put on Preview</b>.</p>
+<figure><a href="../gambar/en/layout.webp"><img src="../gambar/en/layout.webp" width="926" height="659" alt="The layout window with PIP selected" loading="lazy"></a></figure>
+<p>To set positions and sizes yourself, add a <b>Composition</b> input. If that composition is on air, MiphoMix offers to edit a copy so viewers do not see you working on it.</p>
+<h3>Stinger transitions</h3>
+<p>A stinger is an animation that covers the screen for a moment while the picture behind it changes. Under <b>Transition</b>, choose <b>Add Stinger…</b> and pick a transparent WebM, MOV, or set of PNG files, up to 10 seconds long. The switch point is found automatically and can be moved.</p></section>
+<section id="overlay"><h2><a href="#overlay">Product cards, text, and logos</a></h2><p>Overlays appear on top of whatever is on air. Click one to show it and click again to hide it. The first eight also work with <kbd>F1</kbd> to <kbd>F8</kbd>.</p>
+<ol>
+<li>Click <b>⋮</b> on the overlay you want to change, or <b>+ Add overlay</b> to make a new one. You can have up to 16.</li>
+<li>Choose a style: lower third, product card, flash sale, corner text, free text, or your own image.</li>
+<li>Type the text, then drag it into place in the picture on the right. The mouse wheel changes the size.</li>
+<li>Click <b>Save</b>.</li>
+</ol>
+<figure><a href="../gambar/en/overlay.webp"><img src="../gambar/en/overlay.webp" width="1346" height="977" alt="The overlay settings window for a product card" loading="lazy"></a></figure>
+<p>For a logo, banner, or frame you made in Canva or Photoshop, click <b>Choose from file…</b>. Use a PNG with a transparent background. An image with the same shape as the screen fills it automatically.</p></section>
+<section id="suara"><h2><a href="#suara">Set up audio</a></h2><p>Each sound source has its own row in the Audio Mixer. <b>MASTER</b> is the mix sent to your stream and recording.</p>
+<figure class="kecil"><a href="../gambar/en/suara-terbuka.webp"><img src="../gambar/en/suara-terbuka.webp" width="739" height="775" alt="The Audio Mixer with the microphone settings open" loading="lazy"></a></figure>
+<ul>
+<li><b>M</b> mutes that channel for viewers.</li>
+<li><b>S</b> (Solo) only changes what you hear in your headset. The stream does not change.</li>
+<li>Double-click a slider to return to 0 dB.</li>
+<li>Click a channel name to open its other settings.</li>
+</ul>
+<h3>Sound from videos, apps, and games</h3>
+<p>Viewers only hear it while its picture is on Program. To keep it audible all the time, open the channel and turn off <b>Follow Program</b>.</p>
+<h3>Lower the music while you talk</h3>
+<ol>
+<li>Click the microphone channel name, then <b>Effects</b>.</li>
+<li>Click <b>+ Add effect</b> and choose <b>Compressor + ducking</b>.</li>
+<li>Tick <b>Ducking</b>, then choose the music channel.</li>
+</ol>
+<p>Other effects: noise removal for microphones, noise gate, EQ with hum cut, and a limiter that stops the sound from clipping.</p>
+<h3>Sound does not match your lips</h3>
+<p>Open the microphone channel and fill in <b>Delay</b>. Start at 100 ms and raise it a little at a time. Webcams and capture cards usually need 100 to 400 ms.</p>
+<h3>Hear your own stream</h3>
+<p>Click the headset icon on MASTER. Choose the device under <b>Listen on</b>. Use a headset so the microphone does not pick up the sound and squeal.</p></section>
+<section id="tujuan"><h2><a href="#tujuan">Destinations, keys, and quality</a></h2><p>Everything is in <b>Prepare to go live</b>, the window that opens when you press <b>GO LIVE</b>. Each destination has its own server address and key, so you only fill them in once. Keys are stored locked on your PC.</p>
+<h3>YouTube</h3><p>The server address is already filled in. Just paste your stream key.</p>
+<h3>TikTok</h3>
+<p>You need a server address and stream key from TikTok, and not every account gets them. TikTok decides which accounts can. If you have access, copy the <b>Server URL</b> and <b>Stream key</b> from TikTok's LIVE page on a computer. Check the key again before each live, because it can change.</p>
+<p>No key yet? You can try sending the MiphoMix picture to TikTok LIVE Studio with the <a href="#kamera-virtual">virtual camera</a>.</p>
+<h3>Facebook, Shopee, and others</h3><p>Choose <b>+ Other destination</b>, name it, then enter the server address and key from that service. The address must start with <code>rtmp://</code> or <code>rtmps://</code>.</p>
+<div class="note"><b>Never share your stream key.</b><p>Anyone who has it can broadcast on your account. If someone else has seen it, create a new key on that service.</p></div>
+<h3>Choosing a quality</h3>
+<p>These figures are for 1080×1920 or 1920×1080. MiphoMix treats a quality as safe when it needs no more than 70% of your upload speed.</p>
+<div class="scroll"><table><thead><tr><th>Quality</th><th>30 fps</th><th>60 fps</th></tr></thead><tbody><tr><td>Saver</td><td>3.5 Mbps</td><td>5.1 Mbps</td></tr><tr><td>Standard</td><td>6.2 Mbps</td><td>9.2 Mbps</td></tr><tr><td>High</td><td>9.2 Mbps</td><td>13.7 Mbps</td></tr></tbody></table></div>
+<h3>What the check results mean</h3>
+<p><b>Red</b> must be fixed first, such as no internet or an empty key. <b>Yellow</b> should be fixed but can be skipped. Only the server can confirm that a stream key is right, once the live starts.</p>
+<h3>If the internet drops during a live</h3>
+<p>MiphoMix keeps reconnecting by itself until it succeeds or you stop it. Recording carries on.</p></section>
+<section id="rekam"><h2><a href="#rekam">Record</a></h2><p>Click <b>Record</b> to start and click again to finish. The shortcut is <kbd>Ctrl</kbd> + <kbd>R</kbd>. You can record without going live.</p>
+<ul>
+<li>You get an MP4 file in <b>Videos\MiphoMix</b>, with the date and time in its name.</li>
+<li>Change the folder and file name in <b>Output</b>.</li>
+<li>To always record your streams, tick <b>Also record the stream</b> in Prepare to go live.</li>
+<li>When only 1 GB of disk space is left, recording stops and is saved so the file is not damaged.</li>
+</ul></section>
+<section id="kamera-virtual"><h2><a href="#kamera-virtual">Virtual camera</a></h2><p>The virtual camera makes the MiphoMix Program appear as a camera named <b>MiphoMix</b> in other apps.</p>
+<ol>
+<li>Click <b>Virtual camera</b> above the Program screen.</li>
+<li>Click <b>Install virtual camera</b> and allow it when Windows asks. You only do this once.</li>
+<li>Make sure the status is <b>On</b>.</li>
+<li>In the other app, choose the <b>MiphoMix</b> camera. If it is not listed, close and reopen that app.</li>
+</ol>
+<figure><a href="../gambar/en/kamera-virtual.webp"><img src="../gambar/en/kamera-virtual.webp" width="1346" height="971" alt="The virtual camera window with picture shape and quality" loading="lazy"></a></figure>
+<p>Choose <b>Landscape 16:9</b> for meetings, or <b>Follow the stream screen</b> for portrait streams. The camera only carries the picture, so choose your microphone directly in the other app.</p>
+<div class="note"><b>Test it before the day.</b><p>We have not confirmed the virtual camera in every app yet, including Zoom, Google Meet, and TikTok LIVE Studio. If it does not show up in yours, <a href="#bantuan">let us know</a>.</p></div></section>
+<section id="layar-kedua"><h2><a href="#layar-kedua">Second screen and Multiview</a></h2><p>Click <b>Screen</b> above Program, then choose what each screen shows:</p>
+<ul>
+<li><b>Program</b> shows the stream full screen, good for a projector or TV.</li>
+<li><b>Multiview</b> is for the operator: Preview, Program, and up to 8 inputs at once, with a clock and audio meter. Click a slot to choose that input. It is never part of the stream.</li>
+</ul>
+<p>Only one screen? Choose <b>Normal window</b>. Second screen missing? Press <kbd>Win</kbd> + <kbd>P</kbd> and choose <b>Extend</b>. Press <kbd>Esc</kbd> to close the view on that screen.</p></section>
+<section id="workspace"><h2><a href="#workspace">Save your setup</a></h2><p>MiphoMix remembers your last setup and loads it when you open the app. If you run different kinds of streams, save each one as a <b>Workspace</b>.</p>
+<ol><li>Arrange your inputs, audio, and screen size.</li><li>Click <b>Workspace</b>, give it a name, then <b>Save current setup</b>.</li><li>Next time, open <b>Workspace</b> and load it by name.</li></ol>
+<p><b>Save to file…</b> is handy for backups. Stream keys are not saved in that file. Images and videos are not included either, so keep the original files where they are.</p></section>
+<section id="plugin"><h2><a href="#plugin">Plugins and Plugin Pass</a></h2><p>MiphoMix stays free without plugins. Plugins are extra features unlocked with a <b>Plugin Pass</b>: Rp199,000, paid once for every plugin, including future ones. One code works on one PC.</p>
+<div class="note"><b>Plugin Pass is not on sale yet.</b><p>We are getting purchases ready. The buy button will appear in the <b>Plugins</b> menu once they open.</p></div>
+<figure><a href="../gambar/en/plugin.webp"><img src="../gambar/en/plugin.webp" width="1286" height="491" alt="The Plugins menu with Flash sale timer and Restream" loading="lazy"></a></figure>
+<h3>Using a code</h3>
+<ol><li>Open <b>Plugins</b>, click <b>I have a code</b>, paste it, then <b>Activate</b>.</li><li>Click <b>Download</b> on the plugins you need. No plugin downloads by itself.</li><li>Click <b>Use</b>.</li></ol>
+<p>Changing PCs or reinstalling Windows? Click <b>Move to another PC</b> on the old PC first, then use the code on the new one.</p>
+<h3>Flash sale timer</h3>
+<p>A countdown overlay from 1 to 180 minutes. When time is up it can start again, stay at 00:00, or hide itself. The countdown starts each time you show the overlay.</p>
+<h3>Restream</h3>
+<p>This plugin can connect to your Restream account, so you do not enter stream keys. You need your own Restream account, and its limits and costs depend on your Restream plan.</p>
+<ol><li>In <b>Prepare to go live</b>, choose <b>Restream</b>, then <b>Connect Restream</b>.</li><li>Log in and allow access in your browser, then return to MiphoMix.</li><li>Turn on the places to go live. Add new ones on the Restream website.</li></ol>
+<p>MiphoMix is not affiliated with Restream. To go live on TikTok, your account must still meet TikTok's and Restream's requirements.</p></section>
+<section id="pintasan"><h2><a href="#pintasan">Keyboard shortcuts</a></h2><p>This list is also in the app, press <kbd>?</kbd>. Shortcuts do not work while you are typing in a field.</p><table class="pin"><tbody><tr><td><kbd>Space</kbd></td><td>CUT, Preview to Program</td></tr><tr><td><kbd>Enter</kbd></td><td>Chosen transition</td></tr><tr><td><kbd>1</kbd> – <kbd>9</kbd></td><td>Send that input to Preview</td></tr><tr><td><kbd>Ctrl</kbd> + <kbd>1</kbd> – <kbd>9</kbd></td><td>Send that input straight to Program</td></tr><tr><td><kbd>F1</kbd> – <kbd>F8</kbd></td><td>Show or hide an overlay</td></tr><tr><td><kbd>Ctrl</kbd> + <kbd>R</kbd></td><td>Start or stop recording</td></tr><tr><td><kbd>Ctrl</kbd> + <kbd>L</kbd></td><td>Open Prepare to go live. While live, press twice to stop</td></tr><tr><td><kbd>Ctrl</kbd> + <kbd>M</kbd></td><td>Mute or unmute all microphones</td></tr><tr><td><kbd>G</kbd></td><td>Change the size of all input cards</td></tr><tr><td><kbd>Shift</kbd> + <kbd>G</kbd></td><td>Change the size of the card under the pointer</td></tr><tr><td><kbd>?</kbd></td><td>Open the shortcut list</td></tr></tbody></table></section>
+<section id="masalah"><h2><a href="#masalah">Fix common problems</a></h2><details><summary>The camera is not sending video</summary><p>Close other apps that use the camera, then unplug it and plug it back in. If it is still blank, open <b>Input settings</b> and try a lower resolution.</p></details>
+<details><summary>Viewers cannot hear anything</summary><p>Look at the <b>MASTER</b> meter. If it is still, make sure <b>M</b> is off on both Master and the microphone. If the meter moves but you hear nothing yourself, the stream is fine. Click the headset icon on MASTER to listen along.</p></details>
+<details><summary>The video stutters</summary><p>Close other apps, use fewer video inputs, then choose 30 fps in the screen size menu. If it is still heavy, use the 720p size. Make sure your laptop is plugged in.</p></details>
+<details><summary>“LIVE failed to connect, check your stream key”</summary><p>Stop the live, then copy the server address and key again from the service. Make sure no spaces were pasted along with them.</p></details>
+<details><summary>The stream buffers although MiphoMix looks smooth</summary><p>Your upload is usually too slow. Choose <b>Saver</b> quality, use a LAN cable if you can, and stop other downloads.</p></details>
+<details><summary>The game is not captured</summary><p>Automatic mode waits for a full-screen game. Choose Borderless mode in the game settings, or use <b>Choose one game</b> and pick its window.</p></details>
+<details><summary>Sound is doubled or squeals</summary><p>Doubled sound usually means <b>PC audio</b> and an app or game's own sound are both on. Mute one of them. Squealing usually means the microphone hears your speakers, so use a headset.</p></details>
+<details><summary>“GPU off · Try again” appears</summary><p>The graphics card failed to process the video, so MiphoMix moved to the CPU and feels heavier. Stop the live and recording, then click that message. Updating your graphics driver can also help.</p></details>
+<details><summary>Screen size, encoder, or quality cannot be changed</summary><p>All three are locked while you are live or recording. Stop first, then change them.</p></details></section>
+<section id="perbarui"><h2><a href="#perbarui">Update and uninstall</a></h2><p>MiphoMix checks for new versions by itself and downloads them while you are not live or recording. When one is ready, click the notice at the top, then <b>Install now</b> or <b>Install on close</b>. Your inputs and settings stay. To check yourself, open <b>More</b> &gt; <b>Check for a new version</b>.</p>
+<p>To remove it, open <b>Windows Settings</b> &gt; <b>Apps</b>, find MiphoMix, and choose <b>Uninstall</b>. Your recordings are not deleted. If you have a Plugin Pass, click <b>Move to another PC</b> first so the code can be used again.</p></section>
+<section id="bantuan"><h2><a href="#bantuan">Still need help?</a></h2><p>Describe the problem on the <a href="https://github.com/milhamramadhan17/miphomix/issues">MiphoMix issues page</a> (you need a GitHub account). Include your MiphoMix version, Windows version, and what you did just before the problem appeared.</p>
+<p>The app's log is in <b>More</b> &gt; <b>Open problem logs</b>. The issues page is public, so never post stream keys or Plugin Pass codes there, and read the log before attaching it.</p></section>
+</main>
+</div>
+<footer><p>The screenshots use a sample shop and products.</p><p><a href="https://github.com/milhamramadhan17/miphomix">MiphoMix on GitHub</a></p></footer>
+<script src="../skrip.js"></script>
+</body>
+</html>
