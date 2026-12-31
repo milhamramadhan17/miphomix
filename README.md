@@ -22,6 +22,6 @@ Sesudah terpasang, MiphoMix memberi tahu kalau ada versi baru dan bisa diperbaru
 
 Plugin Pass adalah lisensi digital untuk memakai plugin tambahan di MiphoMix. Cukup sekali bayar untuk semua plugin, termasuk plugin yang dirilis nanti. Satu kode berlaku untuk satu PC dan bisa dipindah ke PC lain.
 
-Plugin yang sudah tersedia: **Timer flash sale**, **Restream**, dan **Chat**.
+Plugin yang sudah tersedia: **Timer flash sale**, **Restream**, **Chat**, dan **Daftar putar**.
 
 Pembelian Plugin Pass akan segera dibuka. MiphoMix tetap bisa dipakai gratis tanpa Plugin Pass.
