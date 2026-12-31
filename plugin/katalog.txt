@@ -1,2 +1,2 @@
-32b5006d80011e13bef498c128fd47e80026fa7dc2b341fddd7af02714f197626b712e25ed2e5d7390c26511b13914461c86061889983bcbafd9912a8769fb02
-{"beli": "", "cabut": [], "plugin": [{"id": "timer-flash-sale", "repo": "miphomix-plugin-timer-flash-sale"}, {"id": "restream", "repo": "miphomix-plugin-restream"}, {"id": "chat", "repo": "miphomix-plugin-chat"}], "harga": "Rp199.000"}
+945f27b80e0e9ab22607f54174b8f35d5f2a51f718c7076c2746b1f56f482b5fe10e529bffab9f6ac6c56ba156e0251175938244289696830eec429905217009
+{"beli": "", "cabut": [], "plugin": [{"id": "timer-flash-sale", "repo": "miphomix-plugin-timer-flash-sale"}, {"id": "restream", "repo": "miphomix-plugin-restream"}, {"id": "chat", "repo": "miphomix-plugin-chat"}, {"id": "daftar-putar", "repo": "miphomix-plugin-daftar-putar"}], "harga": "Rp199.000"}
