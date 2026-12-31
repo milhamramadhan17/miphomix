@@ -1,2 +1,2 @@
-945f27b80e0e9ab22607f54174b8f35d5f2a51f718c7076c2746b1f56f482b5fe10e529bffab9f6ac6c56ba156e0251175938244289696830eec429905217009
-{"beli": "", "cabut": [], "plugin": [{"id": "timer-flash-sale", "repo": "miphomix-plugin-timer-flash-sale"}, {"id": "restream", "repo": "miphomix-plugin-restream"}, {"id": "chat", "repo": "miphomix-plugin-chat"}, {"id": "daftar-putar", "repo": "miphomix-plugin-daftar-putar"}], "harga": "Rp199.000"}
+e1f2b34fd5b0da1ac324337a19f84b4d36df9096141ff89f4a881e50dc903f07e0df47090b81e283be6e4e679a1391bb0e93d7b34b305ae198e45eed8d4b7203
+{"beli": "", "cabut": [], "plugin": [{"id": "timer-flash-sale", "repo": "miphomix-plugin-timer-flash-sale"}, {"id": "restream", "repo": "miphomix-plugin-restream"}, {"id": "chat", "repo": "miphomix-plugin-chat"}, {"id": "daftar-putar", "repo": "miphomix-plugin-daftar-putar"}], "harga": "Rp199.000", "aktivasi": "https://miphomix-pass.miphomix.workers.dev"}
